@@ -51,13 +51,38 @@
 		margin: auto;
 		width: 824px;
 		margin: 0 auto;
-	}
+	} ul {
+			width: 950px;
+			height: 50px;
+			text-align: center;
+			margin: 36px auto;
+			display: grid;
+			grid-template: auto / repeat(4,auto);
+		} li {
+			list-style: none;
+			font: 12pt/3em badcomic;
+			text-align: center;
+			background: #66ccff;
+			border-radius: 12px;
+			margin: 3px;
+		} a {
+			text-decoration: none;
+			color: black;
+		} a li:hover {
+			background: #ccffff;
+		}
 </style>
 </head>
 
 <body>
 	<div id="page">
 		<img id="banner" src="rebeccasugar.jpeg"/>
+		<ul>
+			<a href="../Homepage.html"><li>Home</li></a>
+			<a href="https://acunam446.github.io/Video_test_1/page1_video.html"><li>Art Video</li></a>
+			<a href="../javascript/javascript_page.html"><li>Javascript</li></a>
+			<a href="../form_site/forms_index.html"><li>Contact Info</li></a>
+		</ul>
 		<h1> What is Animation?</h1>
 		<button onClick="document.getElementById('ellie').style.animationPlayState='running';">GO!</button>
 		<img id="ellie" src="Walk.png"/>
